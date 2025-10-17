@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Citateur APA 7",
+  "version": "1.1",
+  "description": "Surlignez du texte pour générer une référence APA 7 et voir un résumé dans un panneau latéral.",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "notifications",
+    "clipboardWrite",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Ouvrir le Citateur APA"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}
